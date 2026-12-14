@@ -68,7 +68,6 @@ to the address entered when the invoice was created.
 ## Related repositories
 - [heleket-duplicate-webhooks](https://github.com/turnazeynep081/heleket-duplicate-webhooks) — the resend and fresh-duplicate case, with the crash-after-claim walkthrough.
 
-
 - [heleket-invoice-archive](https://github.com/turnazeynep081/heleket-invoice-archive)
   — the exported 2024-2025 dataset of the same integration.
 - [heleket-fixtures](https://github.com/turnazeynep081/heleket-fixtures)
