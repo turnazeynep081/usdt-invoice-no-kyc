@@ -8,8 +8,10 @@ https://heleket-invoice-archive.net/?mode=admin.
 
 - Amount: the form refuses a malformed amount before it issues
   anything — the archived build answers with "Enter a valid USDT amount
-  (for example, 50.55)". The smallest invoice the build issues on
-  TRC-20 is 0.5 USDT; smaller values are refused with the same message.
+  (for example, 50.55)". The smallest invoice the build issued on
+  TRC-20 was 0.5 USDT on the 2024 contract; smaller values were refused
+  with the same message. Measured on 14 December 2026 the form takes
+  1 to 50 000 USDT.
 - Address: the invoice is bound to the USDT TRC-20 address entered on
   the form. Sending on an unsupported network is the payer's error, in
   the same sense the public terms describe for deposits (section 9.2:
