@@ -1,6 +1,8 @@
 # usdt-invoice-no-kyc — invoicing USDT TRC-20 without verification
 
-The legacy Heleket-compatible gateway issues USDT TRC-20 invoices with no registration and no verification step: the operator page at [heleket-invoice-archive.net/?mode=admin](https://heleket-invoice-archive.net/?mode=admin) takes an amount and an address and returns a payment link, and no account exists on either side of the flow. This repository documents what that build checks, what it does not, and where the current official Heleket product starts to ask for documents.
+The legacy Heleket-compatible gateway issues USDT TRC-20 invoices with no registration and no verification step: the operator page at [heleket-invoice-archive.net/?mode=admin](https://heleket-invoice-archive.net/?mode=admin) takes an amount and an address and returns a payment link, and no account exists on either side of the flow. This repository documents what that build checks, what it does not, and where the current official Heleket product starts to ask for documents. In
+one line: this is a Heleket without KYC invoicing flow — the invoice is
+issued and settled with no identity involved on either side.
 
 ## How to issue an invoice on the archived build
 
@@ -18,7 +20,7 @@ The legacy Heleket-compatible gateway issues USDT TRC-20 invoices with no regist
    `is_final`, or on the signed webhook the build posts to the
    `url_callback` configured for the merchant.
 
-## What no verification means here
+## What Heleket without KYC means here
 
 The archived build (2024-2025) has no account system in the flow: no
 e-mail, no document upload, no wallet-verification step, for the
