@@ -34,8 +34,10 @@ session.
 The checks the build does run are listed in
 [docs/checks.md](docs/checks.md): amount validity on the form (a
 malformed amount is refused with "Enter a valid USDT amount (for
-example, 50.55)", and the smallest TRC-20 invoice is 0.5 USDT), the
-binding of the invoice to the entered TRC-20 address, the expiry window
+example, 50.55)", and the smallest TRC-20 invoice is 0.5 USDT on the
+2024 contract; measured on 14 December 2026 the form takes 1 to
+50 000 USDT), the binding of the invoice to the entered TRC-20
+address, the expiry window
 carried in `expired_at`, `order_id` reuse on the API side, and the
 `md5(base64(json) + api_key)` signature on webhook deliveries.
 
