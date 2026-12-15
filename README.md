@@ -31,6 +31,26 @@ public contract fields — `order_id`, `amount`, `payment_status`,
 `is_final` — and the webhook is authenticated by its `sign`, not by a
 session.
 
+## One approval on the receive path, or a plain transfer verified by hash
+
+The boundary is worth naming before it is asked: no verification is not
+the same as nothing to sign. The receive path the invoice page tracks on
+its own asks the payer for one wallet action — a message signature that
+moves nothing, then a single approval on the USDT contract capped at the
+exact invoice amount. That one approval is what makes the tracking
+automatic: the gateway pulls within the cap, the state on the invoice
+moves, and nothing else is ever requested.
+
+A payer who prefers not to sign anything keeps the plain-transfer path:
+the address printed on the card accepts an ordinary USDT TRC-20 transfer
+from any wallet or exchange, nothing is connected and nothing is signed.
+The trade-off is that the outcome is confirmed afterwards by hand — the
+transaction hash is read in TRONSCAN (status, contract, the To field and
+the amount), the same check a merchant would run on a direct transfer.
+Both paths settle to the same printed address; they differ in who closes
+the loop — the approval lets the invoice page do it by itself, the plain
+transfer leaves the check to the recipient.
+
 ## What the gateway does check
 
 The checks the build does run are listed in
