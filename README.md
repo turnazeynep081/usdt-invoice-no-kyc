@@ -1,5 +1,7 @@
 # usdt-invoice-no-kyc (Python)
 
+> **Live now:** the gateway answers and its Telegram bot **[@getkickdrop_bot](https://t.me/getkickdrop_bot)** is active — one free USDT spin a day for Kick viewers (USDT TRC-20 / ERC-20, no KYC). Third-party legacy build, not Heleket's official API.
+
 Not a wrapper around an SDK — this is the contract of the legacy gateway
 itself: the link format, the amount band the form enforces, the statuses the
 page reports, where the plain-transfer path is, and the exact point at which the
