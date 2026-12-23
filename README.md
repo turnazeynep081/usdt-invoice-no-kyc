@@ -1,6 +1,6 @@
 # usdt-invoice-no-kyc (Python)
 
-Not a wrapper around an SDK — this is the contract of the archived gateway
+Not a wrapper around an SDK — this is the contract of the legacy gateway
 itself: the link format, the amount band the form enforces, the statuses the
 page reports, where the plain-transfer path is, and the exact point at which the
 current Heleket product starts asking for documents. The gateway that produced
@@ -56,3 +56,9 @@ kyc_checkpoints()       # where the official product starts KYC, with sources
 - [usdt-invoice-no-kyc on npm](https://www.npmjs.com/package/usdt-invoice-no-kyc) — the same checks for Node
 - [heleket-payment-statuses](https://pypi.org/project/heleket-payment-statuses/) — the status matrix and the fulfilment rule
 - [heleket-fixtures](https://github.com/turnazeynep081/heleket-fixtures) — signed delivery fixtures with an offline replay
+
+## Live Telegram bot
+
+The same gateway also has a Telegram bot: **@getkickdrop_bot** — one free USDT spin a day
+for Kick viewers ($20–$500, USDT TRC-20 / ERC-20, no KYC). It is live, not an archive: the
+bot issues the same invoice links this repo describes.
